@@ -313,3 +313,69 @@
   font-size: 16px;
   line-height: 133%;
 }
+/* --------footer-------- */
+.footer {
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+}
+.footer__inner {
+  margin-top: 64px;
+  margin-bottom: 32px;
+  padding: 0 24px;
+}
+.footer__top-title {
+  font-weight: 400;
+  font-size: 29px;
+  line-height: 110%;
+  text-transform: uppercase;
+  width: 320px;
+  margin-bottom: 32px;
+}
+.footer__gallery-list {
+  display: flex;
+  gap: 32px;
+}
+.footer__bottom {
+  margin-top: 64px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer__bottom-title {
+  width: 438px;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.3;
+}
+.footer__links {
+  display: flex;
+  gap: 16px;
+}
+.links__list {
+  width: 197px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 133%;
+}
+.links__labe {
+  margin-bottom: 15px;
+}
+.footer__subfooter {
+  display: flex;
+  margin-top: 50px;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.3;
+}
+.footer__link-accent {
+  color: var(--accent-color);
+}
+.footer__button {
+  font-size: 16px;
+  border: none;
+  background-color: var(--accent-color);
+  border-radius: var(--border-radius);
+  color: var(--primary-color);
+  padding: 11px 26px;
+}
