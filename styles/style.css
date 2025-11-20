@@ -350,13 +350,13 @@
   display: flex;
   gap: 16px;
 }
-.links__list {
+.footer__links-list {
   width: 197px;
   font-weight: 400;
   font-size: 16px;
   line-height: 133%;
 }
-.links__labe {
+.footer__links-label {
   margin-bottom: 15px;
 }
 .footer__subfooter {
